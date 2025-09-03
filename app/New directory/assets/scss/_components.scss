@@ -1,0 +1,79 @@
+.panel {
+    border-radius: 24px;
+    background: #FFFFFF;
+    // box-shadow: 0px 2px 16px rgb(20 22 20 / 4%);
+    // box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+
+    @include shadow;
+}
+
+.panel__header {
+    padding: 16px 52px;
+    border-radius: 24px 24px 0 0;
+    // box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    // box-shadow: 0 2px 8px rgba(#000, .04);
+
+    @include shadow;
+}
+
+.panel__title {
+    margin: 0;
+}
+
+.panel__content {
+    padding: 32px;
+
+    .panel__header + & {
+        padding: 16px 32px 32px;
+    }
+}
+
+
+
+// Google Places Typeahead
+// // TODO:
+// .pac-target-input {
+//     position: relative;
+//     z-index: 1001;
+// }
+//
+// .pac-container {
+//     margin-top: -27px;
+//     padding-top: 40px;
+//     border-radius: 0 0 27px 27px;
+//     background: #FCFCFC;
+//     font-family: "Mulish", sans-serif;
+// }
+
+.pac-container {
+    margin-top: 5px;
+    border-radius:27px;
+    background: #FCFCFC;
+    font-family: "Mulish", sans-serif;
+}
+
+.pac-item {
+    padding: 16px 20px;
+    border: 0;
+    color: #8D8D8D;
+    font-size: 16px;
+    line-height: 20px;
+
+    &:hover {
+        background: #F6F6F6;
+        color: #141614;
+    }
+}
+
+.pac-item-query {
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.pac-icon {
+    margin-top: 0;
+}
+
+.pac-logo:after {
+    margin-right: 13px;
+}

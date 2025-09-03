@@ -1,0 +1,44 @@
+$enable-responsive-font-sizes: true;
+
+$font-family-base: 'Mulish', sans-serif;
+
+$body-color: #141614;
+
+$link-color: $body-color;
+$link-hover-decoration: none;
+
+
+$headings-font-weight: 700;
+
+$primary: #83DBCD;
+$secondary: $body-color;
+
+$btn-padding-x: 1.5rem;
+$btn-padding-y: .75rem;
+$btn-line-height: 22px;
+$btn-border-radius: 27px;
+
+$btn-padding-x-lg: 1.75rem;
+$btn-padding-y-lg: 1rem;
+$btn-line-height-lg: 22px;
+$btn-border-radius-lg: 2rem;
+
+$form-group-margin-bottom: 1.25rem;
+
+$input-line-height: 1.25;
+$input-padding-x: 1.25rem;
+$input-padding-y: 1rem;
+$input-border-radius: 27px;
+
+
+$header-height: 108px;
+$header-height-mobile: 74px;
+
+
+
+$zi-header: 1100;
+$zi-active-orders: 1200;
+
+@mixin shadow($opacity: .1) {
+    box-shadow: 0 2px 8px rgba(#000, $opacity);
+}
